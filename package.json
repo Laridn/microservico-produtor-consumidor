@@ -1,0 +1,21 @@
+{
+  "name": "exemplo-amqp",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "fila:produtor": "ts-node src/fila/produtor.ts",
+    "fila:consumidor": "ts-node src/fila/consumidor.ts",
+    "topico:produtor": "ts-node src/topico/produtor.ts",
+    "topico:consumidor": "ts-node src/topico/consumidor.ts"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.5",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.6",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
